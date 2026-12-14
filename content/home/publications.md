@@ -181,6 +181,7 @@ Fuchuan Wei, Rundi Lu, Yuguo Shao, Junfeng Li, Jin-Peng Liu, and Zhengwei Liu
 Philipp Schleich, Tyler Kharazi, Xiangyu Li, Jin-Peng Liu, Alan Aspuru-Guzik, and Nathan Wiebe
 
 - [arXiv:2506.21751](https://arxiv.org/abs/2506.21751)
+- [Quantum 10, 2291 (2026)](https://quantum-journal.org/papers/q-2026-12-09-2291/)
 
 **Infinite-dimensional Extension of the Linear Combination of Hamiltonian Simulation: Theorems and Applications**
 

@@ -67,6 +67,12 @@ subtitle = ""
  css_class = ""
 +++
 
+**A unified quantum framework for the reducible Korteweg-de Vries equations via inverse scattering**
+
+Leyu Chen, Jiaming Sun, Jinhao Yuan, Yuyan Ye, Tiegang Liu, Jin-Peng Liu, Zhen Wang, and Kun Wang
+
+- [arXiv:2610.08219](https://arxiv.org/abs/2612.21426)
+
 **Post-Selection-Free Quantum Automated Learning**
 
 Junkai Wang and Jin-Peng Liu

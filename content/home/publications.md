@@ -141,6 +141,7 @@ Xinmiao Li and Jin-Peng Liu
 Xiangyu Li, Ahmet Burak Catli, Ho Kiat Lim, Matthew Pocrnic, Dong An, Jin-Peng Liu, and Nathan Wiebe
 
 - [arXiv:2603.12398](https://arxiv.org/abs/2603.12398)
+- [Physical Review Research 10, 1103 (2026)](https://doi.org/10.1103/bzgr-bq2s)
 - Presented at [Thematic Program on Quantum Algorithms for Differential Equations, The Fields Institute](http://www.fields.utoronto.ca/activities/26-27/wksp-QADE)
 
 **New gradient methods with 3 dimensional quadratic termination**
@@ -148,6 +149,7 @@ Xiangyu Li, Ahmet Burak Catli, Ho Kiat Lim, Matthew Pocrnic, Dong An, Jin-Peng L
 Yixin Xie, Jin-Peng Liu, Cong Sun, and Ya-Xiang Yuan
 
 - [arXiv:2602.13141](https://arxiv.org/abs/2602.13141)
+- [Journal of Computational Mathematics, 10, 4208 (2026)](https://doi.org/10.4208/jcm.2609-m2026-0047)
 
 **Quantum Speedups for Derivative Pricing Beyond Black-Scholes**
 

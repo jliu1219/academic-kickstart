@@ -67,11 +67,17 @@ subtitle = ""
  css_class = ""
 +++
 
+**Quantum Algorithms for Projected Linear Systems and Linear ODEs with Additive Complexity**
+
+Yixuan Liang and Jin-Peng Liu
+
+- [arXiv:2612.45795](https://arxiv.org/abs/2612.45795)
+
 **A unified quantum framework for the reducible Korteweg-de Vries equations via inverse scattering**
 
 Leyu Chen, Jiaming Sun, Jinhao Yuan, Yuyan Ye, Tiegang Liu, Jin-Peng Liu, Zhen Wang, and Kun Wang
 
-- [arXiv:2610.08219](https://arxiv.org/abs/2612.21426)
+- [arXiv:2612.21426](https://arxiv.org/abs/2612.21426)
 
 **Post-Selection-Free Quantum Automated Learning**
 
